@@ -1,1 +1,1 @@
-![Logo](https://github.com/user-attachments/assets/d3e0f3dc-b778-408b-8d20-4a490b9ff439)
+<img width="462" height="141" alt="13eryllium Logo" src="https://github.com/user-attachments/assets/7206a143-3860-481e-afc2-d10f9160118b" />
